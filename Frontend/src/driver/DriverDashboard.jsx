@@ -379,7 +379,7 @@ function DriverDashboard({ user, onLogout }) {
         </div>
       )}
 
-      {/* ── Change Password Modal ── */}
+      {/* 3.3.2 Add the password change */}
       {modal === 'password' && (
         <div className="drv-modal-bg">
           <div className="drv-modal">

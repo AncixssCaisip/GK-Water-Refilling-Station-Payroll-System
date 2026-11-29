@@ -280,7 +280,7 @@ function DriverDashboard({ user, onLogout }) {
             </>
           )}
 
-          {/* ══ PROFILE ══════════════════════════════════════════════════════ */}
+          {/* 3.3.1 Create the profile view and editing  */}
           {page === 'profile' && (
             <div className="drv-profile-wrap">
               <div className="drv-profile-left">

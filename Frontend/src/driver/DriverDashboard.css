@@ -174,7 +174,7 @@
 .drv-hint { font-size: 12px; color: #6b83a3; margin-top: 8px; text-align: center; }
 .drv-empty { text-align: center; padding: 20px; color: #6b83a3; font-size: 13px; }
 
-/* ── Profile ─────────────────────────────────────────────── */
+/* 3.3.1 Create the profile view and editing */
 .drv-profile-wrap { display: grid; grid-template-columns: 260px 1fr; gap: 14px; align-items: start; max-width: 820px; }
 .drv-profile-left { display: flex; flex-direction: column; gap: 14px; }
 

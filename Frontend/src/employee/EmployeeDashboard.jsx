@@ -442,7 +442,7 @@ function EmployeeDashboard({ user, onLogout }) {
         </div>
       )}
 
-      {/* ── Change Password Modal ── */}
+      {/* 2.3.2 Add the password change */}
       {modal === 'password' && (
         <div className="emp-modal-bg">
           <div className="emp-modal">

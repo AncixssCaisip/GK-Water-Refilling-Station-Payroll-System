@@ -300,7 +300,7 @@ function EmployeeDashboard({ user, onLogout }) {
             </>
           )}
 
-          {/* ══ ATTENDANCE PAGE ══════════════════════════════════════════════ */}
+          {/* 2.2.1 Develop the personal attendance history */}
           {page === 'attendance' && (
             <>
               <div className="emp-att-title">Attendance!</div>

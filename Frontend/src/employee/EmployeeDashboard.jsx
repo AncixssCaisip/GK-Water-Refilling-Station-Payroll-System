@@ -142,7 +142,7 @@ function EmployeeDashboard({ user, onLogout }) {
     fetchData()
   }, [empCode])
 
-  // ── Derived attendance stats ────────────────────────────────────────────────
+  // ── Derived attendance stats //
   const daysPresent = records.filter((r) => r.timeIn).length
   const daysAbsent  = 0 // would need total working days from settings
   const lateCount   = records.filter((r) => String(r.status).toLowerCase() === 'late').length

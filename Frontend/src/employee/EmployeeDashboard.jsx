@@ -412,7 +412,7 @@ function EmployeeDashboard({ user, onLogout }) {
         </div>
       </div>
 
-      {/* ── Edit Profile Modal ── */}
+      {/* 2.3.1 Create the profile view and editing */}
       {modal === 'edit' && (
         <div className="emp-modal-bg">
           <div className="emp-modal">
